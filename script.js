@@ -59,7 +59,7 @@ const projectData = {
         finalScreens: [
             "assets/vanilla-donut.png",
             "assets/chocolate-donut.png",
-            "assets/donut-auth-page.png"
+            "assets/strawberry-donut.png"
         ]
     },
     shopper: {
