@@ -37,7 +37,7 @@ const projectData = {
         heroImg: "assets/strawberry-donut.png",
         figmaLink: "https://www.figma.com/design/N8yvm15tsm99zpDL8UAmny/Donuts?m=dev&t=dwrYYm5jWXvZMngc-1",
         overview: "This project is a modern and visually engaging donut ordering landing page designed to create a playful and attractive food browsing experience. The interface focuses on product presentation, clean navigation, and visually rich UI elements.",
-        problem: "Designing for food products requires striking a balance between high-impact visuals and functional navigation. The goal was to build a brand presence that feels as indulgent as the product.",
+        problem: "Designing for food products requires striking a balance between high-impact visuals and functional navigation. The goal was to build a brand presence that feels as indulgent and enjoyable as the product.",
         objective: "To design a modern food landing page that highlights donut products in an engaging way while maintaining simple navigation.",
         goals: [
             "Create visually attractive product presentation",
@@ -91,6 +91,40 @@ const projectData = {
             "assets/product.png",
             "assets/new-drop.png"
         ]
+    },
+    comicverse: {
+        title: "ComicVerse – Comic Reading Web App",
+        heroImg: "assets/comics.png",
+        figmaLink: "https://www.figma.com/design/jxArERw9W6ADAf8QZTGqdj/login?m=dev&t=dwrYYm5jWXvZMngc-1",
+        overview: "ComicVerse is a modern comic and manga reading web app designed to provide users with a clean and organized reading experience. The interface focuses on category management, browsing, extension support, and personalized comic libraries.",
+        problem: "Comic readers often struggle with cluttered interfaces. The goal was to provide a unified space that prioritizes reading content and organization.",
+        objective: "To create a clean and user-friendly comic reading platform that allows users to browse collections and manage sources through a smooth mobile-first experience.",
+        goals: [
+            "Simplify comic browsing and navigation",
+            "Create an organized library management system",
+            "Improve readability and visual hierarchy",
+            "Add support for comic source extensions",
+            "Create a friendly onboarding and authentication flow"
+        ],
+        layoutGrid: "The app uses a mobile-first layout with card-based content organization and vertically structured navigation. It features rounded containers and a responsive grid for comic cards.",
+        uxDecisions: [
+            "Used bottom navigation for easier one-hand interaction",
+            "Added category filtering for manga/manhwa organization",
+            "Created extension management screens for flexibility",
+            "Used large thumbnails to improve discoverability",
+            "Maintained minimal visual clutter for reading focus"
+        ],
+        outcome: "The final web app delivers a modern and organized comic reading experience with strong usability and clean mobile-focused UI design.",
+        colors: ["#7D83FF", "#F5F5F5", "#1E1E1E", "#E9E9F5", "#5B6EFF"],
+        fonts: ["Poppins Bold", "Poppins Regular"],
+        tools: "Figma",
+        finalScreens: [
+            "assets/extenions.png",
+            "assets/homescreen.png",
+            "assets/library.png",
+            "assets/login-page.png",
+            "assets/welcome-page.png"
+        ]
     }
 };
 
@@ -107,7 +141,7 @@ function openCaseStudy(id) {
     const goalsList = data.goals.map(g => `<li style="margin-bottom: 0.5rem; font-size: 0.95rem;">${g}</li>`).join('');
     const uxList = data.uxDecisions.map(d => `<li style="margin-bottom: 0.5rem; font-size: 0.95rem;">${d}</li>`).join('');
     const screenGallery = data.finalScreens.map(s => `
-        <div class="gallery-item">
+        <div class="gallery-item" style="max-width: ${id === 'comicverse' || id === 'auth' ? '320px' : '100%'}; margin: 0 auto;">
             <img src="${s}" class="gallery-img" loading="lazy" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
         </div>
     `).join('');
